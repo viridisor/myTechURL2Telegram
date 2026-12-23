@@ -1,6 +1,3 @@
-https://techcrunch.com/2026/10/06/uber-is-spending-2-3b-to-get-into-catering/
-https://www.urbanairmobilitynews.com/air-taxis/jury-finds-against-joby-in-aerosonic-claim-of-nda-breach-case/?utm_source=rss&utm_medium=rss&utm_campaign=jury-finds-against-joby-in-aerosonic-claim-of-nda-breach-case
-https://www.urbanairmobilitynews.com/air-taxis/skydrive-and-partners-launch-feasibility-study-for-commercial-evtol-operations-in-western-japan/?utm_source=rss&utm_medium=rss&utm_campaign=skydrive-and-partners-launch-feasibility-study-for-commercial-evtol-operations-in-western-japan
 https://evtolinsights.com/one-week-to-go-final-agenda-published-for-evtol-insights-europe-conference-in-toulouse/?utm_source=rss&utm_medium=rss&utm_campaign=one-week-to-go-final-agenda-published-for-evtol-insights-europe-conference-in-toulouse
 https://evtolinsights.com/38376-2/?utm_source=rss&utm_medium=rss&utm_campaign=38376-2
 https://evtolinsights.com/a2z-chosen-as-partner-for-commercial-drone-delivery-trials-in-indonesia/?utm_source=rss&utm_medium=rss&utm_campaign=a2z-chosen-as-partner-for-commercial-drone-delivery-trials-in-indonesia
@@ -998,3 +995,6 @@ https://cnevpost.com/2026/12/22/autoflight-breaks-ground-evtol-production-base/?
 https://www.urbanairmobilitynews.com/air-taxis/eve-air-mobility-evtol-prototype-completes-full-transition-from-vertical-to-wing-borne-flight/?utm_source=rss&utm_medium=rss&utm_campaign=eve-air-mobility-evtol-prototype-completes-full-transition-from-vertical-to-wing-borne-flight
 https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/
 https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/?ref=rss
+https://cnevpost.com/2026/12/23/geely-e5-arrive-port-of-vancouver-canada-2027-launch/?ref=rss
+https://cnevpost.com/2026/12/23/zeekr-teases-batman-edition-2027-001/?ref=rss
+https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/?ref=rss
