@@ -1,6 +1,3 @@
-https://techcrunch.com/2026/10/08/waymo-locks-in-5b-loan-from-blackstone-pimco-to-fuel-robotaxi-expansion/
-https://cnevpost.com/2026/10/09/byd-opens-pre-orders-second-gen-seagull/
-https://cnevpost.com/2026/10/09/xpeng-launches-dark-knight-package-for-p7-sedan-echoing-nios-design-update-playbook/
 https://cnevpost.com/2026/10/09/li-auto-launch-2026-li-i6-oct-28/
 https://cnevpost.com/2026/10/09/byd-humanoid-robot-design-emerges/
 https://cnevpost.com/2026/10/09/nio-1-2-million-battery-swaps-7-day-holiday/
@@ -998,3 +995,6 @@ https://cnevpost.com/2026/12/26/welion-completes-pre-ipo-financing/?ref=rss
 https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/?ref=rss
 https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/?ref=rss
 https://cnevpost.com/2026/12/27/xiaomi-updated-su7-ultra-to-q2-2027/?ref=rss
+https://cnevpost.com/2026/12/27/nio-es9-50000-cumulative-deliveries/?ref=rss
+https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss
+https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss
